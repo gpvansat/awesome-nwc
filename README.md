@@ -20,6 +20,7 @@ Users connect wallets instantly – no Nostr account required. Apps orchestrate 
 - [NIP-47](https://github.com/nostr-protocol/nips/blob/master/47.md)
 - [NWC interoperability tracker](https://github.com/nostrability/nostrability/issues/77)
 - [BitcoinApps.info](https://bitcoinapps.info/)
+- [satsforbots.com](https://satsforbots.com/tool/nostr-wallet-connect-nwc/) - Directory of Lightning and Nostr Wallet Connect tools for AI agents, with dated checks of each tool
 
 ## Content
 - ⚡ [NWC Wallets](https://github.com/getAlby/awesome-nwc#nwc-wallets)
